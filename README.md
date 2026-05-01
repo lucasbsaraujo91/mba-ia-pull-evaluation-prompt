@@ -10,12 +10,12 @@ Checklist do entregável:
 
 | Item | Status |
 |------|--------|
-| Fork público do [template base](https://github.com/devfullcycle/mba-ia-pull-evaluation-prompt) | Preencher com a URL do seu repositório após publicar |
+| Fork público do [template base](https://github.com/devfullcycle/mba-ia-pull-evaluation-prompt) | https://github.com/lucasbsaraujo91/mba-ia-pull-evaluation-prompt |
 | Código-fonte completo (`src/`, `tests/`, `prompts/`, `datasets/`) | Incluído neste repositório |
 | [`prompts/bug_to_user_story_v2.yml`](prompts/bug_to_user_story_v2.yml) funcional e preenchido | Sim — persona, regras, few-shots, `user_prompt` com `{bug_report}`, metadados |
 | Este `README.md` com as seções exigidas | Abaixo: **Técnicas (Fase 2)**, **Resultados finais**, **Como executar** |
 
-**Sua URL do fork (substitua):** `https://github.com/<seu-usuario>/mba-ia-pull-evaluation-prompt`
+**Sua URL do fork:** https://github.com/lucasbsaraujo91/mba-ia-pull-evaluation-prompt
 
 ---
 
@@ -251,7 +251,7 @@ Use esta lista antes de enviar o trabalho.
 
 | Requisito | Situação |
 |-----------|----------|
-| **1.** Fork público no GitHub com código + `bug_to_user_story_v2.yml` + README | Código e YAML no repo; **substitua** no topo do README a URL `https://github.com/<seu-usuario>/...` pela do seu fork público. |
+| **1.** Fork público no GitHub com código + `bug_to_user_story_v2.yml` + README | Código e YAML no repo; URL do fork: https://github.com/lucasbsaraujo91/mba-ia-pull-evaluation-prompt |
 | **2.A** Seção *Técnicas Aplicadas (Fase 2)* — técnicas, justificativa, exemplos | Coberto em [Técnicas Aplicadas (Fase 2)](#técnicas-aplicadas-fase-2). |
 | **2.B** *Resultados finais* — link LangSmith, screenshots ≥ 0,9, tabela v1 × v2 | Link do **Prompt Hub** + tabela + métricas; prints **runs** + **dataset 15 exemplos** em `docs/evidencias/`; **adicione URL do projeto** (dashboard Runs) na tabela de links; **3 traces** expandidos ainda opcionais como PNGs extras. |
 | **2.C** *Como executar* — pré-requisitos, dependências, comandos por fase | Coberto em [Como Executar](#como-executar). |
